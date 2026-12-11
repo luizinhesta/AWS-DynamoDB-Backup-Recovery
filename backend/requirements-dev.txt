@@ -1,0 +1,5 @@
+# Dependências de desenvolvimento e teste do backend (execução local, sem recursos AWS)
+pytest
+hypothesis
+moto
+boto3

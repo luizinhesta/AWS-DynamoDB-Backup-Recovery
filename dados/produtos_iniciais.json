@@ -1,0 +1,112 @@
+[
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0001",
+    "nome": "Notebook Dell",
+    "categoria": "Notebooks",
+    "descricao": "Notebook Dell Inspiron 15 com processador Intel Core i5, 16 GB de RAM e SSD de 512 GB.",
+    "fotografia": "fotos/notebook-dell.jpg",
+    "preco": 3499.90,
+    "estoque": 12,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0002",
+    "nome": "Monitor LG 27 polegadas",
+    "categoria": "Monitores",
+    "descricao": "Monitor LG de 27 polegadas, resolução Full HD, painel IPS e entradas HDMI e DisplayPort.",
+    "fotografia": "fotos/monitor-lg-27.jpg",
+    "preco": 1199.00,
+    "estoque": 20,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0003",
+    "nome": "Teclado mecânico",
+    "categoria": "Periféricos",
+    "descricao": "Teclado mecânico ABNT2 com switches azuis, iluminação RGB e conexão USB.",
+    "fotografia": "fotos/teclado-mecanico.jpg",
+    "preco": 349.90,
+    "estoque": 35,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0004",
+    "nome": "Mouse sem fio",
+    "categoria": "Periféricos",
+    "descricao": "Mouse óptico sem fio de 2,4 GHz, 1600 DPI, com receptor USB e pilha inclusa.",
+    "fotografia": "fotos/mouse-sem-fio.jpg",
+    "preco": 89.90,
+    "estoque": 60,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0005",
+    "nome": "SSD NVMe 1 TB",
+    "categoria": "Armazenamento",
+    "descricao": "SSD NVMe M.2 de 1 TB com leitura de até 3500 MB/s, ideal para notebooks e desktops.",
+    "fotografia": "fotos/ssd-nvme-1tb.jpg",
+    "preco": 549.00,
+    "estoque": 25,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0006",
+    "nome": "Memória RAM 16 GB",
+    "categoria": "Componentes",
+    "descricao": "Módulo de memória RAM DDR4 de 16 GB, 3200 MHz, para desktops.",
+    "fotografia": "fotos/memoria-ram-16gb.jpg",
+    "preco": 279.90,
+    "estoque": 40,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0007",
+    "nome": "Headset USB",
+    "categoria": "Áudio",
+    "descricao": "Headset USB com microfone com cancelamento de ruído e almofadas confortáveis.",
+    "fotografia": "fotos/headset-usb.jpg",
+    "preco": 199.90,
+    "estoque": 30,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0008",
+    "nome": "Webcam Full HD",
+    "categoria": "Periféricos",
+    "descricao": "Webcam Full HD 1080p com microfone integrado e foco automático.",
+    "fotografia": "fotos/webcam-full-hd.jpg",
+    "preco": 229.00,
+    "estoque": 18,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0009",
+    "nome": "Roteador Wi-Fi 6",
+    "categoria": "Redes",
+    "descricao": "Roteador Wi-Fi 6 dual band AX1800 com quatro antenas e portas Gigabit.",
+    "fotografia": "fotos/roteador-wifi-6.jpg",
+    "preco": 459.90,
+    "estoque": 15,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  },
+  {
+    "produto_id": "3f1c2a52-8b0e-4d6a-9a11-1c0f5e7a0010",
+    "nome": "Pen drive 128 GB",
+    "categoria": "Armazenamento",
+    "descricao": "Pen drive USB 3.0 de 128 GB com velocidade de leitura de até 150 MB/s.",
+    "fotografia": "fotos/pen-drive-128gb.jpg",
+    "preco": 69.90,
+    "estoque": 80,
+    "data_criacao": "2025-01-01T00:00:00Z",
+    "data_atualizacao": "2025-01-01T00:00:00Z"
+  }
+]

@@ -1,0 +1,67 @@
+# Segredos e credenciais (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+credentials
+.aws/
+secrets.*
+*.secret
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Pacotes de implantação gerados
+*.zip
+
+# Capturas de tela não usadas na documentação
+# Erro ou configuração errada
+imagens/imagem (5).png
+imagens/imagem (22).png
+imagens/imagem (39).png
+imagens/imagem (56).png
+imagens/imagem (69).png
+# Formulário incompleto
+imagens/imagem (21).png
+imagens/imagem (77).png
+# Duplicadas
+imagens/imagem (7).png
+imagens/imagem (37).png
+imagens/imagem (48).png
+imagens/imagem (92).png
+imagens/imagem (96).png
+# Mostram o autorizador, que foi removido
+imagens/imagem (84).png
+imagens/imagem (97).png
+# Configurações opcionais da importação
+imagens/imagem (72).png
+imagens/imagem (73).png
+imagens/imagem (74).png
+# Fotos de produto usadas nos cadastros de teste
+imagens/imagem (31).png
+imagens/imagem (32).png
+imagens/imagem (34).png
+
+# Lista temporária gerada durante a organização das imagens
+lista-imagens.txt
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Configuração local do Kiro (specs, steering e hooks)
+.kiro/

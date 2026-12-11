@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AWS DynamoDB — Backup &amp; Recovery</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <h1>AWS DynamoDB — Backup &amp; Recovery</h1>
+    <p class="subtitulo">Catálogo de produtos de informática</p>
+  </header>
+
+  <main class="conteudo">
+    <section class="dashboard" aria-label="Indicadores do estoque">
+      <div class="indicador">
+        <span class="indicador-titulo">Produtos</span>
+        <strong class="indicador-valor" id="dashboard-quantidade">0</strong>
+      </div>
+      <div class="indicador">
+        <span class="indicador-titulo">Itens em estoque</span>
+        <strong class="indicador-valor" id="dashboard-itens">0</strong>
+      </div>
+      <div class="indicador">
+        <span class="indicador-titulo">Valor total do estoque</span>
+        <strong class="indicador-valor" id="dashboard-valor">R$ 0,00</strong>
+      </div>
+    </section>
+
+    <section class="barra-ferramentas" aria-label="Busca e filtros">
+      <div class="campo-barra">
+        <label for="campo-pesquisa">Pesquisar</label>
+        <input type="search" id="campo-pesquisa" placeholder="Nome ou descrição" autocomplete="off">
+      </div>
+      <div class="campo-barra">
+        <label for="filtro-categoria">Categoria</label>
+        <select id="filtro-categoria">
+          <option value="">Todas as categorias</option>
+        </select>
+      </div>
+      <button type="button" id="botao-novo-produto" class="botao-principal">Novo produto</button>
+    </section>
+
+    <div id="area-mensagens" class="area-mensagens" role="status" aria-live="polite"></div>
+
+    <section id="area-formulario" class="area-formulario" aria-label="Formulário de produto" hidden></section>
+
+    <section id="area-catalogo" class="catalogo" aria-label="Catálogo de produtos"></section>
+  </main>
+
+  <footer class="rodape">
+    <p>Laboratório de proteção de dados do Amazon DynamoDB</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
