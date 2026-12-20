@@ -1,12 +1,22 @@
-# Arquitetura
+# ARQUITETURA — Loja Virtual à Prova de Falhas: PITR, Backup, Export S3 e Recuperação no DynamoDB
 
-Este documento descreve a arquitetura do laboratório "AWS DynamoDB — Backup & Recovery": os componentes, o fluxo de uma requisição, o modelo de dados, o fluxo de backup e recuperação, as integrações e as permissões. Os passos de criação dos recursos estão no `IMPLANTACAO.md` e os testes de recuperação estão no `TESTES.md`.
+Este documento descreve a arquitetura do laboratório "Loja Virtual à Prova de Falhas": os componentes, o fluxo de uma requisição, o modelo de dados, o fluxo de backup e recuperação, as integrações e as permissões. Os passos de criação dos recursos estão no `IMPLANTACAO.md` e os testes de recuperação estão no `TESTES.md`.
 
 A aplicação é um catálogo de produtos de informática. Ela é simples de propósito: serve para gerar e consumir dados de teste. O foco do laboratório é a proteção dos dados da tabela DynamoDB.
 
 A arquitetura é totalmente serverless, sem instâncias EC2. O backend é escrito em Python com Boto3 e o frontend é uma SPA em HTML, CSS e JavaScript puros.
 
 ## 1. Diagrama da arquitetura
+
+### 1.1 Visão geral em infográfico
+![Infográfico "Como funciona": problema, acesso, arquitetura, dados, backup, segurança, implantação, serviços, validação e benefícios](imagens/infografico-dynamodb-backup-recovery.png)
+*Infográfico com o resumo do funcionamento do laboratório, do problema aos benefícios da arquitetura.*
+
+### 1.2 Diagrama com os serviços AWS
+![Diagrama da arquitetura com os serviços AWS, a aplicação serverless e os quatro mecanismos de proteção e recuperação](imagens/arquitetura-dynamodb-backup-recovery.png)
+*Diagrama com a entrega global, a aplicação serverless e os quatro caminhos de recuperação para uma nova tabela.*
+
+### 1.3 Diagrama em Mermaid
 
 ```mermaid
 graph TB

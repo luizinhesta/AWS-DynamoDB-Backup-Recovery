@@ -1,4 +1,7 @@
-# AWS DynamoDB — Backup & Recovery
+# Loja Virtual à Prova de Falhas: PITR, Backup, Export S3 e Recuperação no DynamoDB
+
+![Capa do projeto: Amazon DynamoDB, backups e recuperação de dados na AWS](imagens/capa-dynamodb-backup-recovery-revisada.png)
+
 
 **Um laboratório prático para aprender a proteger e recuperar dados no Amazon DynamoDB, usando uma loja virtual de informática como cenário.**
 
@@ -39,6 +42,8 @@ O caminho tem três partes:
 *Ao final dos testes, cada mecanismo gerou a sua própria tabela restaurada ao lado da tabela original.*
 
 ## Arquitetura em poucas palavras
+![Diagrama da arquitetura: aplicação serverless e os quatro mecanismos de proteção e recuperação do DynamoDB](imagens/arquitetura-dynamodb-backup-recovery.png)
+*Diagrama da arquitetura com os serviços da aplicação e os quatro caminhos de recuperação.*
 
 - **Frontend:** HTML, CSS e JavaScript puros, publicados no Amazon S3 e entregues pelo Amazon CloudFront com domínio próprio (Route 53) e certificado HTTPS (AWS Certificate Manager).
 - **API:** Amazon API Gateway (HTTP API) chamando duas funções AWS Lambda em Python: uma para o CRUD de produtos e outra para gerar a URL de envio de fotografias.
@@ -94,22 +99,3 @@ O desenho completo, com diagrama, fluxos e permissões, está em [ARQUITETURA.md
     ├── carga_inicial.py         # Carga dos dez produtos direto no DynamoDB
     └── gerar_fotografias.py     # Gera as imagens da pasta fotografias/
 ```
-
-## Testes automatizados
-
-Os testes do código rodam na sua máquina, sem acessar a conta AWS:
-
-```powershell
-# Backend
-pip install -r backend/requirements-dev.txt
-pytest backend/tests
-
-# Frontend
-cd frontend
-npm install
-npm test
-```
-
-## Fontes e licenças das fotografias
-
-As dez imagens da pasta `fotografias/` são ilustrações geradas pelo próprio projeto com o script `scripts/gerar_fotografias.py` (Python com Pillow). Não são fotografias reais nem derivam de material de terceiros, e o uso é livre no laboratório. O detalhamento de cada arquivo está em [fotografias/LICENCAS.md](fotografias/LICENCAS.md).

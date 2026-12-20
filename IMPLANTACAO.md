@@ -1,4 +1,4 @@
-# IMPLANTAÇÃO — AWS DynamoDB: Backup & Recovery
+# IMPLANTAÇÃO — Loja Virtual à Prova de Falhas: PITR, Backup, Export S3 e Recuperação no DynamoDB
 
 Este guia leva você, passo a passo, da conta AWS vazia até o laboratório completo: aplicação web, API, tabela DynamoDB e todos os mecanismos de proteção de dados configurados. Toda a infraestrutura é criada manualmente no **Console AWS (AWS Management Console)** em português. Os nomes de menus, campos e opções aparecem também em inglês, entre parênteses, porque o texto exato pode variar um pouco entre versões do console.
 

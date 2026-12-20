@@ -1,4 +1,4 @@
-# TESTES — AWS DynamoDB: Backup & Recovery
+# TESTES — Loja Virtual à Prova de Falhas: PITR, Backup, Export S3 e Recuperação no DynamoDB
 
 Este guia reúne os cinco testes práticos do laboratório. Eles usam a mesma infraestrutura criada no `IMPLANTACAO.md`: a mesma Tabela_Produtos, a mesma Função_Lambda, o mesmo AWS_Backup e o mesmo Bucket_Exportacoes. Nenhum recurso novo é criado além das tabelas restauradas e das exportações geradas durante os testes.
 
